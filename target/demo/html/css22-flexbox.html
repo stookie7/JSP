@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <!-- 반응형 웹의 기본 -->
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+        <title>flexbox 실습</title>
+        <style>
+            /* box-sizing start */
+            .div1 {
+                width: 300px;
+                height: 100px;
+                border: 1px solid blue;
+            }
+            .div2 {
+                width: 300px;
+                height: 100px;
+                border: 1px solid red;
+                padding: 50px;
+            }
+            .div3 {
+                 width: 300px;
+                height: 100px;
+                border: 1px solid blue;
+                box-sizing: border-box;
+            }
+            .div4 {
+                width: 300px;
+                height: 100px;
+                border: 1px solid red;
+                padding: 50px;
+                box-sizing: border-box;
+            }
+            /* box-sizing end */
+
+            /* flex-box는 위치와 정렬에 대한 content 처리 */
+            /* flex-box1 : flex-direction start */
+            .container,.container1,.container2,.container3,.container4 {
+                /* flex-box는 display가 flex인 사오항에서 작업 */
+                display: flex;
+                border-bottom: 1px solid #ffcc00;
+                background-color: skyblue;
+                padding: 1em;
+                color: white;
+            }
+            h2 {
+                color: red;
+            }
+            h2 b {
+                color: black;
+            }
+
+            .container1 {
+                /* column부분을 block 태그처럼 처리 */
+                flex-direction: column;
+            }
+
+            .container2 {
+                flex-direction: column-reverse;
+            }
+
+            .container3{
+                flex-direction: row;
+            }
+
+            .container4 {
+                flex-direction: row-reverse;
+            }
+
+            /* flex-box1 : flex-direction end */
+
+            /* box css */
+            .box1, .box2, .box3, .box4 {
+                padding: 2em;
+                margin: 0.5em;
+                background-color: white;
+                color: black;
+            }
+
+            hr {
+                height: 3px;
+                background-color: #ccc;
+                border: none;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div>
+        </div>
+            <!-- 
+            flex-direction : flex 컨테이너 내에 있는 item(contact)을 배치할 때,
+            사용할 주축 및 방향을 지정하는 속성 -->
+            <br>
+            <div class="flex-direction">
+              <h2>기본 값:
+                <b>container는 하늘색 1,2,3,4은 항목(item);</b>
+              </h2>
+              <div class="container">
+                <div class="box1">box1</div>
+                <div class="box2">box2</div>
+                <div class="box3">box3</div>
+                <div class="box4">box4</div>
+              </div>
+              <h2>flex-direction:
+                <b>column;</b>
+              </h2>
+              <div class="container1">
+                <div class="box1">box1</div>
+                <div class="box2">box2</div>
+                <div class="box3">box3</div>
+                <div class="box4">box4</div>
+              </div>
+              <h2>flex-direction:
+                <b>column-reverse;</b>
+              </h2>
+              <div class="container2">
+                <div class="box1">box1</div>
+                <div class="box2">box2</div>
+                <div class="box3">box3</div>
+                <div class="box4">box4</div>
+              </div>
+              <h2>flex-direction:
+                <b>row;</b>
+              </h2>
+              <div class="container3">
+                <div class="box1">box1</div>
+                <div class="box2">box2</div>
+                <div class="box3">box3</div>
+                <div class="box4">box4</div>
+              </div>
+              <h2>flex-direction:
+                <b>row-reverse;</b>
+              </h2>
+              <div class="container4">
+                <div class="box1">box1</div>
+                <div class="box2">box2</div>
+                <div class="box3">box3</div>
+                <div class="box4">box4</div>
+              </div>
+            </div>
+    
+        <div>
+            <h1>box-sizing</h1>
+            <h2>box-sizing 적용하기 전</h2>
+            <div class="div1">
+                이 div는 더 작습니다.(너비는 300px, 높이는 100px)
+            </div>
+            <br>
+            <div class="div2">
+                이 div는 더 큽니다.(너비는 300px, 높이는 100px)
+            </div>
+            <hr>
+            <h2>box-sizing 적용 후</h2>
+            <div class="div3">
+                둘다 같은 크기(너비는 300px, 높이는 100px)
+            </div>
+            <br>
+            <div class="div4">
+                둘다 같은 크기(너비는 300px, 높이는 100px)
+            </div>
+        </div>
+    </body>
+</html>

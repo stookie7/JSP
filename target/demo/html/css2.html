@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <title>font css</title>
+        <style>
+            /* font css : CSS를 사용한 글꼴, 크기, 굵기, 스타일 지정 */
+            .serif {
+                font-family: 'Times New Roman', Times, serif;
+                
+            }
+            .sansserif{
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .monospace{
+                font-family: 'Lucida Console', Courier, monospace;
+            }
+            .text1 {
+                /* font style */
+                color: blueviolet;
+                font-style: oblique; /* oblique 비슷 italic*/
+                font-weight: bolder;
+                font-size: medium;
+                font-variant: small-caps; /* 소문자를 대문자로 변경. 크기는 소문자 */
+            }
+            .text2 {
+                /* font 속성으로 여러가지 폰트 설정을 처리
+                font: style variant weight font-size/line-height font-family
+                */
+                color: darkcyan;
+                font: italic bold lighter 15px "Nanum Gothic", sans-serif;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Font CSS 적용할 내용 -->
+        <p class="serif"><span class="text1">The Saxe–Goldstein hypothesis is a prediction in archaeology about the relationship between a society's </span> funerary practices and its social organization. 
+            <br>在现实生活中恐怕寸步难行。其他负面评价则主要集中在配角落入年轻性感医生的刻板俗套
+        </p> 
+        <p class="sansserif">
+        The Saxe–Goldstein hypothesis is a prediction in archaeology about the relationship between a society's funerary practices and its social organization. 
+            <br><span class="text2">在现实生活中恐怕寸步难行。其他负面评价则主要集中在配角落入年轻性感医生的刻板俗套</span>
+        </p>
+        </p> 
+        <p class="monospace">
+        The Saxe–Goldstein hypothesis is a prediction in archaeology about the relationship between a society's funerary practices and its social organization. 
+            <br>在现实生活中恐怕寸步难行。其他负面评价则主要集中在配角落入年轻性感医生的刻板俗套
+        </p>
+
+        </body>
+</html>

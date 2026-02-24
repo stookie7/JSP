@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+        <title>CSS 특성들</title>
+        <style>
+            h1 {background-color: yellowgreen;}
+            h1 {background-color: chocolate;}
+            /* css에 우선 순위 값 */
+            div#a {background-color: forestgreen;}
+            #a {background-color: greenyellow;}
+            div[id=a] {background-color: blue;}
+            #a {background-color: yellowgreen;}
+            .intro {background-color: brown;}
+            div div[class="intro"] {background-color: aqua;}
+        </style>
+    </head>
+    <body>
+        <h1>heading 1</h1>
+        <p>동일한 경우 순서대로 나중에 사용된 css가 최종 적용됨.</p>
+        <hr>
+        <div>
+            <h2>CSS 특성 계산2</h2>
+            <div id="a">div 태그입니다.</div>
+            <p>div #a는 css우선순위 값이 101, div[id=a]는 10을 가짐</p>
+        </div>
+        <div>
+            <h2>CSS 특성 계산3</h2>
+            <div class="intro">div 태그입니다.</div>
+            <p>클래스는 10을 가지고 있고, 일반 태그는 1을 가집니다.</p>
+        </div>
+    </body>
+</html>
